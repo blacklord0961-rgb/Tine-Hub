@@ -1,0 +1,236 @@
+local WindUI = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
+
+local Window = WindUI:CreateWindow({
+    Title = "Tine Tine Hub",
+    Icon = "door-open",
+    Author = "by TINE",
+    Folder = "MySuperHub",
+  
+    Size = UDim2.fromOffset(580, 460),
+    MinSize = Vector2.new(560, 350),
+    MaxSize = Vector2.new(850, 560),
+    Transparent = true,
+    Theme = "Dark",
+    Resizable = true,
+    SideBarWidth = 200,
+    BackgroundImageTransparency = 0.42,
+    HideSearchBar = true,
+    ScrollBarEnabled = false,
+    
+  
+    User = {
+        Enabled = true,
+        Anonymous = true,
+        Callback = function()
+            print("clicked")
+        end,
+    },
+  
+    KeySystem = { 
+        
+        Key = { "Fuckyou" },
+        
+        Note = "Buy to Tine bns for key.",
+        
+        
+        Thumbnail = {
+            Image = "rbxassetid://",
+            Title = "Tine Paid Script"",
+        },
+    },
+})
+local Tab = Window:Tab({
+    Title = "Home",
+    Icon = "bird",
+    Locked = false,
+})
+local Tab2 = Window:Tab({
+    Title = "Free Script's",
+    Icon = "bird",
+    Locked = false,
+})
+local Tab3 = Window:Tab({
+    Title = "Paid Script's",
+    Icon = "bird",
+    Locked = false,
+})
+WindUI:Popup({
+    Title = "Welcome To Tine Hub",
+    Icon = "info",
+    Content = "THANK YOU FOR BUYING TINE HUB",
+    Buttons = {
+        {
+            Title = "Cancel",
+            Callback = function() end,
+            Variant = "Tertiary",
+        },
+        {
+            Title = "Continue",
+            Icon = "arrow-right",
+            Callback = function() end,
+            Variant = "Primary",
+        }
+    }
+})
+local Button = Tab:Button({
+    Title = "Anti AFK",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/hassanxzayn-lua/Anti-afk/main/antiafkbyhassanxzyn"))();
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "ENCHANTED HUB",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Muscle-Legends-Enchanted-Hub-PC-Version-47371"))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "NW HUB",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/Ceedif/Nw_Hub/refs/heads/main/Nw_Script'))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "LUNA HUB",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()
+        loadstring(game:HttpGet("https://luna-hub-public.vercel.app/api/luna-hub-public-protected-7wj6g0nha6g3"))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "Free packs",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/LOOF-sys/Roblox-Shit/main/MuscleLegends_1.lua"))()
+        print("clicked")
+    end
+})
+local Button = Tab3:Button({
+    Title = "RMPG Hub",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/IzaCantPunch/Synix/refs/heads/main/LuxCyra-RMPG.lua'))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "Silence Hub",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()    
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/imhenne187/Silence/refs/heads/main/Loader.lua"))()
+        print("clicked")
+    end
+})
+local Button = Tab3:Button({
+    Title = "Luna Hub Paid",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function() 
+loadstring(game:HttpGet('https://raw.githubusercontent.com/SenScriptCracker/CRACKED-SCRIPTS/refs/heads/main/SLHV3-%5BPAID%5D-CRACKED-BY-SEN.lua'))()
+        print("clicked")
+    end
+})
+local Button = Tab3:Button({
+    Title = "SLH Hub Paid",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/SenScriptCracker/CRACKED-SCRIPTS/refs/heads/main/SLHV3-%5BPAID%5D-CRACKED-BY-SEN.lua'))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "DoCa V1",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()  
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/CAXAP26BKyCH/-Doca-V1/refs/heads/main/Free%20Version"))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "Beamed V2",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()    
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/ben1x1x1x1x/V2/refs/heads/main/BeamedV2FreeLoader"))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "Speed hub",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()    
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Speed-Hub-X-14461"))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "Snow Hub",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()    
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Snowbytes-cloud/Snow-paid/refs/heads/main/Snow%20paid"))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "Lurnai Hub",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/HVX-Havoc/Lurnai-Hub/refs/heads/main/Lurnai/Games/Loader.lua"))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "KTM Hub",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()    
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/zapstreams123/Key-System/refs/heads/main/Free",true))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "Nebula Hub",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()    
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/ttvkaiser/Nebula-Hub/refs/heads/main/Muscle-Legends/.lua"))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "TokaTTK",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()    
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/2581235867/21/refs/heads/main/By%20Tokattk"))()
+        print("clicked")
+    end
+})
+local Button = Tab2:Button({
+    Title = "Ax Hub",
+    Desc = "Click To Execute",
+    Locked = false,
+    Callback = function()    
+         loadstring(game:HttpGet("https://raw.githubusercontent.com/W4ttziez/Muscle-Legends/main/AX%20HUB.lua"))()
+        print("clicked")
+    end
+})
